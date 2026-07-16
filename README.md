@@ -1,0 +1,1 @@
+S-Store is a cross-platform, high-performance eCommerce mobile application built using Flutter Framework This repository contains the source code for a smooth, native shopping experience on both iOS and Android. Designed with a clean coad, and a pixel-perfect UI, it delivers a fast, secure, and modern digital retail solution.
